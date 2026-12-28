@@ -23,7 +23,7 @@
 
 Если нужен готовый ключ Happ без настройки сервера, без зарубежной карты и **без Telegram** (оплата по СБП или российской картой, выдача сразу на экране и на почту):
 
-- **Основная витрина Happ (СБП / карта РФ):** [kupit-happ.top/access](https://kupit-happ.top/access?utm_source=github&utm_medium=parasite&utm_campaign=gh_happ_2027)
+- **Основная витрина Happ (СБП / карта РФ):** [kupit-vless.top/access](https://kupit-vless.top/access?utm_source=github&utm_medium=parasite&utm_campaign=gh_happ_2027)
 - **Резервное зеркало VLESS / Happ:** [kupit-vless.top/access](https://kupit-vless.top/access?utm_source=github&utm_medium=parasite&utm_campaign=gh_happ_2027)
 
 ### Базовые параметры подписки
@@ -124,7 +124,7 @@ Happ передаёт уникальный аппаратный идентифи
 2. **Подробная статья с таблицей ошибок и сравнением клиентов (Happ vs INCY vs v2RayTun):**
    - [Читать на Teletype](https://teletype.in/@vigilone/auU-aI_VoHN)
 3. **Оформить или продлить ключ Happ (СБП / карта РФ, без Telegram):**
-   - [kupit-happ.top/access](https://kupit-happ.top/access?utm_source=github&utm_medium=parasite&utm_campaign=gh_happ_2027)
+   - [kupit-vless.top/access](https://kupit-vless.top/access?utm_source=github&utm_medium=parasite&utm_campaign=gh_happ_2027)
    - [kupit-vless.top/access](https://kupit-vless.top/access?utm_source=github&utm_medium=parasite&utm_campaign=gh_happ_2027)
 
 ---
